@@ -9,5 +9,14 @@ namespace API.DbContext
             : base(options) { }
 
         public DbSet<BookingEntity> Bookings { get; set; }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            var builder = modelBuilder;
+            base.OnModelCreating(modelBuilder);
+            builder.Entity<BookingEntity>().ToTable("Gym_Booking_Bookings");
+        }
+
+
     }
 }
