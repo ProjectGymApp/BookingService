@@ -366,3 +366,4 @@ FodyWeavers.xsd
 
 #EF Core migrations
 **/Migrations/
+/API/appsettings.json
